@@ -2,7 +2,7 @@
   "name": "hello-goodbye-server",
   "private": true,
   "scripts": {
-    "start": "node sevrer.js"
+    "start": "node server.js"
   },
   "dependencies": {
     "express": "^5.1.0"
