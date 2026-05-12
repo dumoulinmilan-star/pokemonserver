@@ -1,11 +1,12 @@
-# hello-goodbye-server
-## debugging practice
+# pokemon-server
 
-Build command: npm install
-Start command: npm start
+## simple express practice
 
-Routes:
-- `GET /hello` returns `hello 👋`
-- `GET /goodbye` returns `goodbye 👋`
+A small Express server that returns hardcoded information about different Pokémon.
 
-This server has at least 5 bugs preventing it from running properly. Try to locate the bugs and connect to the server's two available routes.
+---
+
+## Build command
+
+```bash
+npm install

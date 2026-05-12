@@ -1,19 +1,26 @@
-const express = require('express')
+const express = require("express")
 
 const app = express()
 const port = process.env.PORT || 3000
-const greetEmoji = "👋"
 
-app.get('/', (req, res) => {
-    res.send("Welcome to the hello/goodbye server.")
+app.get("/", (req, res) => {
+    res.send("Welcome to the Pokémon server!")
 })
 
-app.get('/hello', (req, res) => {
-    res.send(`hello ${greetEmoji}`)
+app.get("/pikachu", (req, res) => {
+    res.send("Pikachu is an Electric type Pokémon ⚡")
 })
 
-app.get('/goodbye', (req, res) => {
-    res.send(`goodbye ${greetEmoji}`)
+app.get("/charmander", (req, res) => {
+    res.send("Charmander is a Fire type Pokémon 🔥")
+})
+
+app.get("/squirtle", (req, res) => {
+    res.send("Squirtle is a Water type Pokémon 💧")
+})
+
+app.get("/bulbasaur", (req, res) => {
+    res.send("Bulbasaur is a Grass type Pokémon 🌱")
 })
 
 app.listen(port, () => {
